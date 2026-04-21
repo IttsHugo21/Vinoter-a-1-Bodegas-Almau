@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bodegas Almau | Tradición en el Tubo de Zaragoza desde 1870</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --almau-red: #8B0000;
+            --almau-gold: #D4AF37;
+            --almau-dark: #1A1A1A;
+            --almau-cream: #F9F7F2;
+        }
+        body { font-family: 'Lato', sans-serif; background-color: var(--almau-cream); color: var(--almau-dark); }
+        h1, h2, h3, .font-serif { font-family: 'Playfair Display', serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .btn-gold {
+            background-color: var(--almau-gold);
+            transition: all 0.3s ease;
+        }
+        .btn-gold:hover {
+            background-color: #bfa030;
+            transform: translateY(-2px);
+        }
+        .section-padding { padding: 80px 20px; }
+        .legal-content { display: none; }
+        .active-page { display: block !important; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body>
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold font-serif text-red-900">BODEGAS ALMAU</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8 text-sm uppercase tracking-widest font-semibold">
+                        <a href="#inicio" onclick="showMainContent()" class="hover:text-red-800">Inicio</a>
+                        <a href="#historia" onclick="showMainContent()" class="hover:text-red-800">Nuestra Historia</a>
+                        <a href="#carta" onclick="showMainContent()" class="hover:text-red-800">La Carta</a>
+                        <a href="#contacto" onclick="showMainContent()" class="hover:text-red-800">Contacto</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700"><i class="fas fa-bars text-2xl"></i></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenedor Principal de la Web -->
+    <main id="main-content">
+        
+        <!-- Hero Section -->
+        <section id="inicio" class="hero-bg h-screen flex items-center justify-center text-center text-white px-4">
+            <div>
+                <p class="uppercase tracking-[0.3em] mb-4 text-gold-400">Desde 1870</p>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6">Tradición en el corazón de Zaragoza</h1>
+                <p class="text-xl md:text-2xl max-w-2xl mx-auto mb-8 font-light italic text-gray-200">
+                    "Más que una vinotería, una leyenda viva en El Tubo."
+                </p>
+                <div class="flex flex-col md:flex-row gap-4 justify-center">
+                    <a href="#carta" class="btn-gold text-black px-8 py-3 rounded font-bold uppercase text-sm">Ver la Carta</a>
+                    <a href="#contacto" class="border border-white hover:bg-white hover:text-black transition px-8 py-3 rounded font-bold uppercase text-sm">Cómo llegar</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resumen Rápido -->
+        <section class="bg-white py-12 border-b">
+            <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <i class="fas fa-wine-glass text-3xl text-red-900 mb-2"></i>
+                    <h3 class="font-bold">Bodega Tradicional</h3>
+                    <p class="text-sm text-gray-600">Referente desde 1870</p>
+                </div>
+                <div>
+                    <i class="fas fa-utensils text-3xl text-red-900 mb-2"></i>
+                    <h3 class="font-bold">Anchoas Famosas</h3>
+                    <p class="text-sm text-gray-600">Nuestra especialidad estrella</p>
+                </div>
+                <div>
+                    <i class="fas fa-map-marker-alt text-3xl text-red-900 mb-2"></i>
+                    <h3 class="font-bold">El Tubo</h3>
+                    <p class="text-sm text-gray-600">C. de los Estébanes, 10</p>
+                </div>
+                <div>
+                    <i class="fas fa-star text-3xl text-red-900 mb-2"></i>
+                    <h3 class="font-bold">4.2 / 5</h3>
+                    <p class="text-sm text-gray-600">+3,000 reseñas</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Historia -->
+        <section id="historia" class="section-padding max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-red-900 font-bold uppercase tracking-widest text-sm">Patrimonio Histórico</span>
+                    <h2 class="text-4xl font-bold mt-4 mb-6">Un viaje en el tiempo a través del vino</h2>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        Bodegas Almau no es solo un bar; es un archivo histórico de la gastronomía zaragozana. Ubicados en la emblemática Calle de los Estébanes, hemos servido a generaciones de locales y visitantes desde finales del siglo XIX.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Nuestro local mantiene la esencia de los antiguos despachos de vino, donde la madera, las barricas y el aroma a solera cuentan historias de otra época. Somos famosos por haber reinventado la tapa tradicional, elevando nuestra anchoa a la categoría de mito.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="rounded-lg overflow-hidden h-64 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1568213816046-0ee1c42bd559?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="[Interior de la bodega]" class="w-full h-full object-cover">
+                    </div>
+                    <div class="rounded-lg overflow-hidden h-64 mt-8 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1516594915697-87eb3b1c14ea?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="[Vinos y Tapas]" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Carta / Especialidades -->
+        <section id="carta" class="bg-gray-100 section-padding">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold">Nuestras Especialidades</h2>
+                    <p class="text-gray-600 mt-4">Sabores que definen a Zaragoza</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Plato 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-red-900">
+                        <h3 class="text-xl font-bold mb-4 font-serif">La Anchoa de Almau</h3>
+                        <p class="text-gray-600 text-sm mb-4">Original, con crema de queso, con miel o salmuera. El bocado imprescindible de El Tubo.</p>
+                        <div class="text-red-900 font-bold">Especialidad de la Casa</div>
+                    </div>
+                    <!-- Plato 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-red-900">
+                        <h3 class="text-xl font-bold mb-4 font-serif">Vinos de la Tierra</h3>
+                        <p class="text-gray-600 text-sm mb-4">Selección exhaustiva de Cariñena, Campo de Borja, Somontano y Calatayud.</p>
+                        <div class="text-red-900 font-bold">Copas y Botellas</div>
+                    </div>
+                    <!-- Plato 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-red-900">
+                        <h3 class="text-xl font-bold mb-4 font-serif">Vermut de Grifo</h3>
+                        <p class="text-gray-600 text-sm mb-4">El acompañamiento perfecto para un mediodía tradicional en el casco histórico.</p>
+                        <div class="text-red-900 font-bold">Tradicíon Líquida</div>
+                    </div>
+                </div>
+
+                <div class="mt-12 text-center">
+                    <p class="text-gray-600 italic">Rango de precios: 10€ - 20€ por persona</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto y Mapa -->
+        <section id="contacto" class="section-padding max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-4xl font-bold mb-8">¿Dónde estamos?</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-map-marker-alt text-red-900 text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold">Dirección</h4>
+                                <p class="text-gray-600">Calle de los Estébanes, 10, Casco Antiguo<br>50003 Zaragoza, España</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-phone text-red-900 text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold">Teléfono</h4>
+                                <p class="text-gray-600">976 29 98 34</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-clock text-red-900 text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold">Horario</h4>
+                                <p class="text-gray-600">Consúltanos directamente por teléfono para horarios actualizados y festivos.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-info-circle text-red-900 text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold">Servicios</h4>
+                                <p class="text-gray-600">Comer allí | No disponible a domicilio</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-96 rounded-2xl overflow-hidden shadow-lg border border-gray-200 bg-gray-100">
+                    <!-- Mapa Embebido de Google (Ubicación real aproximada) -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2981.3364404652433!2d-0.8797089234199144!3d41.65215577126744!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd5914ed03623f99%3A0xe6759c28905a90f9!2sBodegas%20Almau!5e0!3m2!1ses!2ses!4v1700000000000!5m2!1ses!2ses" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Páginas Legales (Contenido Oculto por defecto) -->
+    <div id="legal-container" class="legal-content section-padding max-w-4xl mx-auto pt-32">
+        <button onclick="showMainContent()" class="mb-8 text-red-900 font-bold"><i class="fas fa-arrow-left mr-2"></i> Volver al inicio</button>
+        
+        <!-- Aviso Legal -->
+        <div id="aviso-legal" class="legal-page hidden">
+            <h2 class="text-3xl font-bold mb-6">Aviso Legal</h2>
+            <div class="prose text-gray-700 space-y-4">
+                <p>En cumplimiento con el deber de información recogido en artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico, a continuación se reflejan los siguientes datos: la empresa titular de dominio web es <strong>Bodegas Almau S.L.</strong>, con domicilio a estos efectos en C. de los Estébanes, 10, 50003 Zaragoza.</p>
+                <p>El acceso y/o uso de este portal de Bodegas Almau atribuye la condición de USUARIO, que acepta, desde dicho acceso y/o uso, las Condiciones Generales de Uso aquí reflejadas.</p>
+                <p>El portal proporciona el acceso a multitud de informaciones, servicios o datos en Internet pertenecientes a Bodegas Almau o a sus licenciantes a los que el USUARIO pueda tener acceso.</p>
+            </div>
+        </div>
+
+        <!-- Política de Privacidad -->
+        <div id="politica-privacidad" class="legal-page hidden">
+            <h2 class="text-3xl font-bold mb-6">Política de Privacidad</h2>
+            <div class="prose text-gray-700 space-y-4">
+                <p>Bodegas Almau cumple con las directrices de la Ley Orgánica 15/1999 de 13 de diciembre de Protección de Datos de Carácter Personal y el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo.</p>
+                <p><strong>Responsable:</strong> Bodegas Almau.<br><strong>Finalidad:</strong> Gestión de consultas y reservas telefónicas.<br><strong>Legitimación:</strong> Consentimiento del interesado.<br><strong>Derechos:</strong> Acceso, rectificación, supresión y otros derechos explicados en la información adicional que puede solicitar en nuestro local.</p>
+            </div>
+        </div>
+
+        <!-- Cookies -->
+        <div id="cookies" class="legal-page hidden">
+            <h2 class="text-3xl font-bold mb-6">Política de Cookies</h2>
+            <div class="prose text-gray-700 space-y-4">
+                <p>Una cookie es un pequeño fichero de texto que se almacena en su navegador cuando visita casi cualquier página web. Su utilidad es que la web sea capaz de recordar su visita cuando vuelva a navegar por esa página.</p>
+                <p>Este sitio web utiliza cookies propias y de terceros para fines analíticos y para mostrarle publicidad personalizada en base a un perfil elaborado a partir de sus hábitos de navegación. Usted puede configurar o rechazar la utilización de cookies a continuación.</p>
+                <ul class="list-disc pl-6">
+                    <li>Cookies técnicas: Necesarias para el funcionamiento de la web.</li>
+                    <li>Cookies de análisis: Miden el número de visitas.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-950 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-12">
+            <div>
+                <h3 class="font-serif text-2xl mb-6">Bodegas Almau</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Preservando el arte del buen vino y la tapa tradicional en el corazón de Zaragoza desde hace más de 150 años.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-bold uppercase text-xs tracking-widest mb-6">Enlaces Rápidos</h4>
+                <ul class="text-gray-400 space-y-2 text-sm">
+                    <li><a href="#inicio" onclick="showMainContent()" class="hover:text-white">Inicio</a></li>
+                    <li><a href="#historia" onclick="showMainContent()" class="hover:text-white">Historia</a></li>
+                    <li><a href="#carta" onclick="showMainContent()" class="hover:text-white">Nuestra Carta</a></li>
+                    <li><a href="https://www.google.com/search?q=Bodegas+Almau+opiniones" target="_blank" class="hover:text-white text-yellow-500">Valorar en Google ★★★★★</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold uppercase text-xs tracking-widest mb-6">Legal</h4>
+                <ul class="text-gray-400 space-y-2 text-sm">
+                    <li><a href="javascript:void(0)" onclick="showLegal('aviso-legal')" class="hover:text-white">Aviso Legal</a></li>
+                    <li><a href="javascript:void(0)" onclick="showLegal('politica-privacidad')" class="hover:text-white">Política de Privacidad</a></li>
+                    <li><a href="javascript:void(0)" onclick="showLegal('cookies')" class="hover:text-white">Política de Cookies</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-12 pt-8 border-t border-zinc-800 text-center text-gray-500 text-xs">
+            &copy; 2024 Bodegas Almau. Todos los derechos reservados. | Hecho con pasión por el vino.
+        </div>
+    </footer>
+
+    <!-- Banner de Cookies -->
+    <div id="cookie-banner" class="fixed bottom-0 left-0 w-full bg-white shadow-2xl p-6 border-t z-[100] transform translate-y-full transition-transform duration-500">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <p class="text-sm text-gray-600">
+                Utilizamos cookies propias y de terceros para mejorar su experiencia. Al continuar navegando, acepta nuestra <a href="javascript:void(0)" onclick="showLegal('cookies')" class="underline">política de cookies</a>.
+            </p>
+            <div class="flex gap-4">
+                <button onclick="acceptCookies()" class="bg-zinc-900 text-white px-6 py-2 rounded text-sm font-bold">Aceptar todas</button>
+                <button onclick="acceptCookies()" class="border border-gray-300 px-6 py-2 rounded text-sm">Configurar</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Lógica de navegación de páginas legales sin recarga
+        function showLegal(pageId) {
+            document.getElementById('main-content').style.display = 'none';
+            document.getElementById('legal-container').classList.add('active-page');
+            
+            // Ocultar todas las subpáginas legales
+            const pages = document.querySelectorAll('.legal-page');
+            pages.forEach(p => p.classList.add('hidden'));
+            
+            // Mostrar la seleccionada
+            document.getElementById(pageId).classList.remove('hidden');
+            window.scrollTo(0, 0);
+        }
+
+        function showMainContent() {
+            document.getElementById('main-content').style.display = 'block';
+            document.getElementById('legal-container').classList.remove('active-page');
+            window.scrollTo(0, 0);
+        }
+
+        // Gestión de Banner de Cookies
+        window.onload = function() {
+            if (!localStorage.getItem('cookies-aceptadas')) {
+                setTimeout(() => {
+                    document.getElementById('cookie-banner').classList.remove('translate-y-full');
+                }, 1000);
+            }
+        };
+
+        function acceptCookies() {
+            localStorage.setItem('cookies-aceptadas', 'true');
+            document.getElementById('cookie-banner').classList.add('translate-y-full');
+        }
+
+        // Menú móvil (simplificado)
+        const menuBtn = document.getElementById('mobile-menu-button');
+        menuBtn.addEventListener('click', () => {
+            alert("Esta es una demo. En una versión de producción, aquí se abriría el menú lateral móvil.");
+        });
+    </script>
+</body>
+</html>
